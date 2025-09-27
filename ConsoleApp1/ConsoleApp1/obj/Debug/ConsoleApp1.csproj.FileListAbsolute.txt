@@ -1,0 +1,7 @@
+C:\Traitement du txt TP2\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Traitement du txt TP2\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Traitement du txt TP2\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\Traitement du txt TP2\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Traitement du txt TP2\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Traitement du txt TP2\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Traitement du txt TP2\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
